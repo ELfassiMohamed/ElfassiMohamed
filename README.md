@@ -12,7 +12,7 @@ Over the last few years I've worked on projects ranging from AI interview simula
 
 ##  Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-el-fassi) 
-[![More About Me](https://img.shields.io/badge/More%20About%20Me-8A2BE2)](https://mohamedelfassi.pages.dev/) 
+[![More About Me](https://img.shields.io/badge/More%20About%20Me-8A2BE2)](https://mohamedelfassi.com/) 
 
 
 #  Tech Stack:
